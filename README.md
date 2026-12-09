@@ -1,5 +1,5 @@
 # BF-RFPOpt: Brillouin-Folded Riesz-Kernel Spectrum Optimization on Non-Spectral Self-Similar Measures
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25004639.svg)](https://doi.org/10.5281/zenodo.25004639)
 Official reproducible Python implementation and numerical benchmarks for the manuscript:  
 **"Brillouin-Folded Riesz-Kernel Spectrum Optimization for Sparse Signal Recovery on Non-Spectral Self-Similar Measures"**  
 **Author:** Magdoleen Mutseam Mudawi (Department of Mathematics, Sudan International University)
@@ -20,6 +20,7 @@ Deterministic Fourier frequency design for compressed sensing on non-spectral or
 - `bf-rfpopt.ipynb`: Complete reproducible Jupyter/Kaggle notebook generating all tables (`Table 1`–`Table 3`), paired $95\%$ confidence intervals, and 300-DPI figures.
 - `paper2_brillouin_spectrum_and_recovery.png`: Fractal Fourier mask energy profile with zero-free Fundamental Brillouin Zone and 30-trial paired reconstruction error comparison.
 - `paper2_sample_complexity_and_conditioning.png`: Sample-complexity phase transition curve ($m \in [40, 80]$) and true-support condition number $\kappa_2(\Phi_{S^*})$ comparison.
-
+## Citation & Archival DOI
+Archived permanently on Zenodo: https://doi.org/10.5281/zenodo.25004639
 ## Requirements
 - Python 3.8+ (`numpy`, `scipy`, `pandas`, `matplotlib`)
